@@ -1,0 +1,27 @@
+name: Research task
+description: Define a question that requires evidence before implementation
+title: "[Research]: "
+labels: ["research"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why this matters
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Proposed method
+      description: Interviews, desk research, prototype test, technical experiment, or another method.
+  - type: textarea
+    id: output
+    attributes:
+      label: Expected output
+      description: Decision, report, recommendation, dataset, or prototype.
